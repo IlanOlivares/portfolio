@@ -520,3 +520,32 @@ section{padding:clamp(80px,11vw,160px) 0}
 @keyframes scan{from{transform:translateX(-100%)}to{transform:translateX(250%)}}
 @media (max-width:900px){.check{grid-template-columns:1fr}}
 @media (max-width:520px){.rings{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:24px}}
+
+/* ===== Process: a tangle of vendors pulled into one line ===== */
+.knot{padding-bottom:clamp(72px,9vw,140px)}
+.knot-pin{padding-top:clamp(72px,9vw,140px)}
+.knot-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:clamp(16px,2.4vw,40px);margin:clamp(24px,4vw,56px) 0 clamp(56px,7vw,96px)}
+.knot-a,.knot-b{font:400 clamp(1.5rem,3.4vw,3.4rem)/1 var(--serif);letter-spacing:-1px;white-space:nowrap}
+.knot-b{color:var(--blue)}
+.knot-box{position:relative;aspect-ratio:1000/520}
+.knot-box svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.kl{fill:none;stroke:var(--blue);stroke-width:2;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-linejoin:round}
+.kd{position:absolute;left:var(--x);top:var(--y,50%);width:11px;height:11px;margin:-5.5px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 4px var(--paper)}
+.kv,.ks{position:absolute;left:var(--x);white-space:nowrap;transform:translateX(-50%)}
+.kv{top:var(--y);margin-top:-.7em;font-size:.82rem;line-height:1;padding:7px 11px;border-radius:99px;border:1px solid var(--line);background:var(--paper);color:var(--muted);opacity:0}
+.ks{top:50%;margin-top:22px;font:500 clamp(.72rem,1.15vw,1rem)/1.2 var(--sans);text-align:center}
+.ks i{display:block;font:200 clamp(1rem,1.6vw,1.5rem)/1 var(--serif);color:var(--blue);margin-bottom:6px;font-style:normal}
+.knot .phases li::before{display:none}
+.knot .phases li{padding-top:26px}
+.knot-live{padding-top:0}
+.knot-live .knot-pin{height:280vh;padding-top:0}
+.knot-live .knot-pin>.wrap{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;justify-content:center}
+.knot-live .knot-row{margin-bottom:0}
+.knot-live .phases{margin-top:calc(-1*clamp(40px,8vh,110px))}
+@media (max-width:760px){
+  .knot-row{grid-template-columns:1fr 1fr;row-gap:28px}
+  .knot-box{grid-column:1/-1;grid-row:2;aspect-ratio:1000/620}
+  .knot-b{text-align:right}
+  .ks{white-space:normal;width:22%}
+  .kv{font-size:.72rem;padding:6px 9px}
+}

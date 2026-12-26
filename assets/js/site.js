@@ -107,3 +107,39 @@
     }).catch(function(){msg.innerHTML=c.fail;}).then(function(){clearInterval(tick);ck.classList.remove('busy');});
   });
 })();
+
+(function(){
+  // Process knot: scroll pulls a tangled line straight
+  var k=document.querySelector('.knot'); if(!k||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var pin=k.querySelector('.knot-pin'), path=k.querySelector('.kl'), dots=k.querySelectorAll('.kd'), kv=k.querySelectorAll('.kv'), ks=k.querySelectorAll('.ks'),
+      a=k.querySelector('.knot-a'), N=200, CY=260, P=[], TAU=Math.PI*2, last=-1, DT=[.14,.38,.62,.86];
+  function sm(x){x=Math.max(0,Math.min(1,x));return x*x*(3-2*x);}
+  function tangle(t){
+    var u=(t-.5), w=sm((t-.04)/.13)*sm((.96-t)/.13), ang=u*TAU*5.2,
+        r=205*(.7+.3*Math.sin(u*TAU*2.3+.9)),
+        x=500+r*1.15*Math.cos(ang+.4)+30*Math.sin(u*TAU*3.1), y=CY+r*Math.sin(ang*1.19+1.1),
+        lx=1000*t, ly=CY+34*Math.sin(t*TAU*1.5)*(1-w);
+    return [lx+(x-lx)*w, ly+(y-ly)*w];
+  }
+  for(var i=0;i<=N;i++){var t=i/N; P.push({t:t,k:tangle(t)});}
+  function at(t,p){var g=tangle(t), e=1-p; return [1000*t+(g[0]-1000*t)*e, CY+(g[1]-CY)*e];}
+  function draw(p){
+    var pts=P.map(function(o){return at(o.t,p);}), d='M'+pts[0][0].toFixed(1)+' '+pts[0][1].toFixed(1);
+    for(var i=0;i<pts.length-1;i++){var p0=pts[i-1]||pts[i],p1=pts[i],p2=pts[i+1],p3=pts[i+2]||p2;
+      d+='C'+(p1[0]+(p2[0]-p0[0])/6).toFixed(1)+' '+(p1[1]+(p2[1]-p0[1])/6).toFixed(1)+' '+(p2[0]-(p3[0]-p1[0])/6).toFixed(1)+' '+(p2[1]-(p3[1]-p1[1])/6).toFixed(1)+' '+p2[0].toFixed(1)+' '+p2[1].toFixed(1);}
+    path.setAttribute('d',d);
+    path.style.stroke=p>.98?'':'color-mix(in srgb,var(--blue) '+Math.round(p*100)+'%,var(--ink))';
+    dots.forEach(function(el,j){var q=at(DT[j],p);el.style.left=q[0]/10+'%';el.style.top=q[1]/5.2+'%';el.style.opacity=.35+.65*p;});
+    var vo=1-sm(p/.3), so=sm((p-.72)/.22);
+    kv.forEach(function(el){el.style.opacity=vo;});
+    ks.forEach(function(el,j){el.style.opacity=sm((p-.68-j*.04)/.2);el.style.transform='translate(-50%,'+(1-so)*10+'px)';});
+  }
+  k.classList.add('knot-live');
+  function tick(){
+    var r=pin.getBoundingClientRect(), span=r.height-innerHeight, raw=span>0?Math.max(0,Math.min(1,-r.top/span)):1,
+        p=sm((raw-.08)/.74); p=Math.round(p*500)/500;
+    if(p!==last){last=p;draw(p);}
+  }
+  var busy=false; function on(){if(!busy){busy=true;requestAnimationFrame(function(){busy=false;tick();});}}
+  addEventListener('scroll',on,{passive:true}); addEventListener('resize',on); tick();
+})();
