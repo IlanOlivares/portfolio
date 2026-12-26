@@ -549,3 +549,15 @@ section{padding:clamp(80px,11vw,160px) 0}
   .ks{white-space:normal;width:22%}
   .kv{font-size:.72rem;padding:6px 9px}
 }
+
+/* ===== Audience links ===== */
+a.sector{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
+a.sector:hover{text-decoration-thickness:2px}
+.related a:not(:has(span)) b{margin:0}
+
+/* ===== Pinned hero: scroll steps through the services ===== */
+@media (min-width:1001px) and (min-height:760px) and (prefers-reduced-motion:no-preference){
+  .hero-scroll{height:210vh}
+  .hero-scroll .hero-grid{position:sticky;top:clamp(104px,calc(50vh - 290px),24vh)}
+}
+.foot-time{margin-left:14px;padding-left:14px;border-left:1px solid var(--line-inv);font-variant-numeric:tabular-nums}

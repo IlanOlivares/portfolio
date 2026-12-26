@@ -70,6 +70,17 @@
   if(pb) pb.addEventListener('click',function(){userPaused=!userPaused;pb.setAttribute('aria-pressed',userPaused);pb.setAttribute('aria-label',userPaused?st.dataset.play:st.dataset.pause);hold();});
   function vis(v){visible=v; if(v&&!started){started=true; go(reduce?lastOf(0):0);} else hold();}
   if('IntersectionObserver' in window){ new IntersectionObserver(function(es){vis(es[0].isIntersecting);},{threshold:.3}).observe(st); } else vis(true);
+  // Scrolling through the pinned hero steps through the services
+  var hs=document.querySelector('.hero-scroll'), hg=hs&&hs.querySelector('.hero-grid'), sIdx=-1, sBusy=false;
+  function sTick(){
+    sBusy=false; if(getComputedStyle(hg).position!=='sticky') return;
+    var span=hs.offsetHeight-hg.offsetHeight, top=parseFloat(getComputedStyle(hg).top)||0, d=top-hs.getBoundingClientRect().top;
+    if(span<200) return;
+    var idx=Math.max(0,Math.min(segs.length-1,Math.floor(d/span*segs.length)));
+    if(sIdx<0){sIdx=idx;return;}
+    if(idx!==sIdx){sIdx=idx; if(started&&(f===BLANK||F[f].sc!==idx)){capSc=-1; dets.forEach(function(x){x.classList.remove('on');}); go(firstOf(idx));}}
+  }
+  if(hs&&!reduce) addEventListener('scroll',function(){if(!sBusy){sBusy=true;requestAnimationFrame(sTick);}},{passive:true});
 })();
 
 (function(){
@@ -142,4 +153,12 @@
   }
   var busy=false; function on(){if(!busy){busy=true;requestAnimationFrame(function(){busy=false;tick();});}}
   addEventListener('scroll',on,{passive:true}); addEventListener('resize',on); tick();
+})();
+(function(){
+  // Footer: local time at the studio
+  var b=document.querySelector('.foot-base'); if(!b||!window.Intl) return;
+  var s=b.lastElementChild, es=document.documentElement.lang==='es', t=document.createElement('time'), fmt; t.className='foot-time';
+  try{fmt=new Intl.DateTimeFormat(es?'es-MX':'en-US',{timeZone:'America/Denver',hour:'numeric',minute:'2-digit'});}catch(e){return;}
+  function up(){var n=new Date();t.dateTime=n.toISOString();t.textContent=fmt.format(n).toLowerCase();t.title=es?'Hora local en El Paso':'Local time in El Paso';}
+  up(); s.appendChild(t); setInterval(up,30000);
 })();
