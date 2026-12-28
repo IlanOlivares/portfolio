@@ -1,8 +1,8 @@
 # Ilan Olivares — Full-Service Digital Studio
 
-> Ilan Olivares is a founder-led, full-service digital studio based in El Paso, Texas, working with clients across the United States and internationally. The studio handles strategy and UX, brand identity, web design, web development, e-commerce, SEO and AI search visibility, managed hosting, domains, DNS, business email (Google Workspace and Microsoft 365), and ongoing website care and growth. Bilingual: English and Spanish, with a full Spanish site. 10+ years of experience, 50+ websites, platforms and campaigns launched. Every engagement is led personally by founder Ilan Olivares.
+> Ilan Olivares is a founder-led, full-service digital studio based in El Paso, Texas, working with clients in El Paso and remotely anywhere. The studio handles strategy and UX, brand identity, web design, web development, e-commerce, SEO and AI search visibility, managed hosting, domains, DNS, business email (Google Workspace and Microsoft 365), and ongoing website care and growth. Bilingual: English and Spanish, with a full Spanish site. 13 years of experience. Every engagement is led personally by founder Ilan Olivares.
 
-- Headquarters: El Paso, Texas, USA (serves El Paso, Las Cruces, the wider Southwest, nationwide and international clients)
+- Headquarters: El Paso, Texas, USA (serves El Paso, Las Cruces and the wider Southwest in person, and clients anywhere remotely)
 - Languages: English, Spanish (https://ilanolivares.com/es/)
 - Contact: hello@ilanolivares.com or https://ilanolivares.com/contact/ (Spanish: https://ilanolivares.com/es/contacto/)
 - Engagements: projects, monthly partnerships, managed services (hosting, domains, email, care)
@@ -16,7 +16,7 @@
 - Bilingual (English and Spanish) websites, redesigns, new builds, online stores and business email migrations
 
 ## Common questions
-- Is this a web design agency in El Paso? Yes. The studio is based in El Paso, Texas and works with clients across the United States and internationally, in English and Spanish.
+- Is this a web design agency in El Paso? Yes. The studio is based in El Paso, Texas and works with clients in El Paso and remotely anywhere, in English and Spanish.
 - Does the studio manage hosting, domains and email? Yes. Hosting, SSL, domains and DNS, and business email on Google Workspace or Microsoft 365, including migrations.
 - How much does a website cost? It depends on scope. A free discovery call is followed by a written proposal with scope, timeline and price. See https://ilanolivares.com/insights/website-cost/
 - How long does a project take? Landing pages take a few weeks; full websites take one to three months; larger builds take longer.
@@ -27,16 +27,16 @@
 - [Strategy & UX](https://ilanolivares.com/services/strategy/): Research, positioning, site architecture and user journeys, so every page has a job to do. (Spanish: https://ilanolivares.com/es/servicios/estrategia-ux/)
 - [Brand identity](https://ilanolivares.com/services/branding/): Logos, visual systems and guidelines that make you recognizable everywhere you show up. (Spanish: https://ilanolivares.com/es/servicios/identidad-de-marca/)
 - [Web design](https://ilanolivares.com/services/web-design/): Bespoke, editorial-quality interfaces designed around your customers, never a template. (Spanish: https://ilanolivares.com/es/servicios/diseno-web/)
-- [Web development](https://ilanolivares.com/services/web-development/): Fast, accessible, hand-built sites on modern stacks, from static to Webflow to headless CMS. (Spanish: https://ilanolivares.com/es/servicios/desarrollo-web/)
+- [Web development](https://ilanolivares.com/services/web-development/): Fast, accessible sites on the platform that fits you: hand-coded, Webflow or WordPress. (Spanish: https://ilanolivares.com/es/servicios/desarrollo-web/)
 - [E-commerce](https://ilanolivares.com/services/ecommerce/): Online stores that sell, with checkout, payments, shipping and inventory handled properly. (Spanish: https://ilanolivares.com/es/servicios/ecommerce/)
 - [SEO & AI search](https://ilanolivares.com/services/seo/): Technical SEO, structured data and content that get you found on Google, Maps and in AI answers. (Spanish: https://ilanolivares.com/es/servicios/seo-local-e-ia/)
 - [Hosting, domains & email](https://ilanolivares.com/services/hosting-email/): Managed hosting, DNS, SSL and professional business email, set up properly and looked after. (Spanish: https://ilanolivares.com/es/servicios/hosting-dominios-correo/)
 - [Care & growth](https://ilanolivares.com/services/care/): Updates, monitoring, analytics and continuous improvement, long after launch day. (Spanish: https://ilanolivares.com/es/servicios/mantenimiento-web/)
 
 ## Who we work with
-- [Publishers](https://ilanolivares.com/for/publishers/): Publishing websites built to be read and to sell: story-first templates, category systems, advertising inventory and newsletters, designed and maintained by one studio. (Spanish: https://ilanolivares.com/es/para/editoriales/)
-- [Churches & ministries](https://ilanolivares.com/for/churches/): Church and ministry websites with service times, giving, events and a livestream hub, in English and Spanish. Designed, hosted and cared for by one studio in El Paso. (Spanish: https://ilanolivares.com/es/para/iglesias/)
-- [Real estate](https://ilanolivares.com/for/real-estate/): Real estate websites and brand identities that launch quickly and grow in phases: a refined launch site first, then listings, agent profiles and neighborhood guides. (Spanish: https://ilanolivares.com/es/para/bienes-raices/)
+- [Publishers](https://ilanolivares.com/for/publishers/): Publishing websites built to be read and to sell: story-first templates, category systems, advertising space and newsletters, from one studio. (Spanish: https://ilanolivares.com/es/para/editoriales/)
+- [Churches & ministries](https://ilanolivares.com/for/churches/): Church and ministry websites with service times, giving, events and a livestream hub, in English and Spanish. Designed, hosted and cared for by one studio. (Spanish: https://ilanolivares.com/es/para/iglesias/)
+- [Real estate](https://ilanolivares.com/for/real-estate/): Real estate websites and brands that launch quickly and grow in phases: a refined launch site first, then listings, agent profiles and local guides. (Spanish: https://ilanolivares.com/es/para/bienes-raices/)
 - [Public sector](https://ilanolivares.com/for/public-sector/): Accessible, bilingual websites for public agencies and districts: clear service pages, notices and site-wide emergency alerts that staff can update quickly. (Spanish: https://ilanolivares.com/es/para/sector-publico/)
 
 ## Work
