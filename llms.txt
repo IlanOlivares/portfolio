@@ -52,3 +52,8 @@
 - [About the studio](https://ilanolivares.com/studio/) (Spanish: https://ilanolivares.com/es/estudio/)
 - [Selected work](https://ilanolivares.com/work/)
 - [FAQ](https://ilanolivares.com/#faq)
+
+## Case studies
+
+- [Cuál Puente (English)](https://ilanolivares.com/work/cual-puente/): how public border wait times became one answer
+- [Cuál Puente (Español)](https://ilanolivares.com/es/trabajo/cual-puente/)

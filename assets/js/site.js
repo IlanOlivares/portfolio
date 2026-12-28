@@ -151,3 +151,16 @@
   function up(){var n=new Date();t.dateTime=n.toISOString();t.textContent=fmt.format(n).toLowerCase();t.title=es?'Hora local en El Paso':'Local time in El Paso';}
   up(); s.appendChild(t); setInterval(up,30000);
 })();
+(function(){
+  // Films: load near the screen, play while visible, always pausable; still image when motion is reduced
+  var v=document.querySelectorAll('.film video'); if(!v.length||!window.IntersectionObserver) return;
+  var calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  v.forEach(function(el){
+    var b=el.parentNode.querySelector('.film-btn'), want=!calm, seen=false;
+    function label(){var on=!el.paused;b.classList.toggle('paused',!on);b.setAttribute('aria-label',on?b.dataset.pause:b.dataset.play);}
+    function go(){if(!el.src)el.src=el.dataset.src;var p=el.play();if(p)p.catch(label);}
+    b.hidden=false; label(); el.addEventListener('play',label); el.addEventListener('pause',label);
+    b.addEventListener('click',function(){want=el.paused; want?go():el.pause();});
+    new IntersectionObserver(function(e){seen=e[e.length-1].isIntersecting; if(seen&&want)go(); else if(!seen&&!el.paused)el.pause();},{threshold:.3}).observe(el);
+  });
+})();
