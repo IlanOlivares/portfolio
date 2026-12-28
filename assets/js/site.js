@@ -164,3 +164,12 @@
     new IntersectionObserver(function(e){seen=e[e.length-1].isIntersecting; if(seen&&want)go(); else if(!seen&&!el.paused)el.pause();},{threshold:.3}).observe(el);
   });
 })();
+
+(function(){
+  // Abundant case study: the broadcast timeline draws itself once, when it comes into view
+  var o=document.querySelector('.ab-effort ol');
+  if(!o||!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  o.classList.add('draw');
+  var io=new IntersectionObserver(function(e){if(e[e.length-1].isIntersecting){o.classList.add('on');io.disconnect();}},{threshold:.25});
+  io.observe(o);
+})();

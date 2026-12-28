@@ -755,3 +755,16 @@ a.sector:hover{text-decoration-thickness:2px}
 .ab-origin .wrap>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px clamp(32px,6vw,100px);margin-top:clamp(36px,5vw,72px)}
 .ab-origin p{margin:0;max-width:46ch;font-size:clamp(1.1rem,1.4vw,1.25rem);line-height:1.55}
 @media (max-width:860px){.ab-origin .wrap>div{grid-template-columns:minmax(0,1fr)}}
+/* Abundant: timeline motion */
+@media (prefers-reduced-motion:no-preference){
+.ab-effort ol.draw li{border-color:transparent}
+.ab-effort ol.draw li::after{content:"";position:absolute;left:0;top:-1px;width:100%;height:1px;background:var(--ink);transform:scaleX(0);transform-origin:0 0;transition:transform .7s cubic-bezier(.3,.7,.2,1) calc(var(--i)*.32s)}
+.ab-effort ol.draw li::before{opacity:0;transform:scale(.3);transition:opacity .3s calc(var(--i)*.32s),transform .5s cubic-bezier(.2,.9,.3,1.3) calc(var(--i)*.32s)}
+.ab-effort ol.draw li>*{opacity:0;transform:translateY(10px);transition:opacity .6s calc(var(--i)*.32s + .12s),transform .7s cubic-bezier(.2,.7,.2,1) calc(var(--i)*.32s + .12s)}
+.ab-effort ol.draw li:nth-child(1){--i:0}.ab-effort ol.draw li:nth-child(2){--i:1}.ab-effort ol.draw li:nth-child(3){--i:2}.ab-effort ol.draw li:nth-child(4){--i:3}
+.ab-effort ol.draw.on li::after,.ab-effort ol.draw.on li>*{transform:none;opacity:1}
+.ab-effort ol.draw.on li::before{opacity:1;transform:none}
+.ab-effort ol.draw.on li:nth-child(3)::before{animation:ab-live 2.4s ease-in-out 1.6s infinite}
+@keyframes ab-live{0%,100%{box-shadow:0 0 0 7px color-mix(in srgb,var(--blue) 22%,transparent)}50%{box-shadow:0 0 0 12px color-mix(in srgb,var(--blue) 7%,transparent)}}
+@media (max-width:860px){.ab-effort ol.draw li::after{left:-1px;top:0;width:1px;height:100%;transform:scaleY(0)}.ab-effort ol.draw li:last-child::after{display:none}}
+}
