@@ -565,3 +565,16 @@ a.sector:hover{text-decoration-thickness:2px}
 .more-in{display:grid;grid-template-columns:1fr 1fr;gap:22px 20px;padding:6px 0 26px}
 .more-in .full,.more-in fieldset{grid-column:1/-1}
 @media (max-width:640px){.more-in{grid-template-columns:1fr}}
+
+/* ===== Work page ===== */
+.wk-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,4vw,64px) clamp(20px,2.4vw,36px)}
+.wk-img{display:block;border-radius:20px;overflow:hidden;border:1px solid var(--line);background:var(--paper-2)}
+.wk-img img{display:block;width:100%;height:auto;transition:transform .6s cubic-bezier(.6,0,.15,1)}
+.wk-img:hover img{transform:scale(1.02)}
+.wk-meta{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;margin-top:18px}
+.wk h3{font:500 clamp(1.3rem,1.8vw,1.7rem)/1.15 var(--serif);letter-spacing:-.5px;margin:0 0 6px}
+.wk p{margin:0;color:var(--muted)}
+.wk .wk-role{margin-top:6px;font-size:.92rem}
+.wk-link{font-size:.92rem;white-space:nowrap;text-underline-offset:4px}
+@media (max-width:760px){.wk-grid{grid-template-columns:1fr}.wk-meta{flex-direction:column;gap:10px}}
+@media (prefers-reduced-motion:reduce){.wk-img img{transition:none}}
