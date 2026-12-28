@@ -59,3 +59,5 @@
 - [Cuál Puente (Español)](https://ilanolivares.com/es/trabajo/cual-puente/)
 - [The City Magazine (English)](https://ilanolivares.com/work/the-city/): a publishing platform a magazine team runs with no technical background
 - [The City Magazine (Español)](https://ilanolivares.com/es/trabajo/the-city/)
+- [Abundant Church (English)](https://ilanolivares.com/work/abundant-church/): website, app, livestream and film for a church since 2018
+- [Abundant Church (Español)](https://ilanolivares.com/es/trabajo/abundant-church/)
