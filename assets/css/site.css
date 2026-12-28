@@ -667,3 +667,44 @@ a.sector:hover{text-decoration-thickness:2px}
 .jobs h3{font:400 clamp(1.3rem,1.9vw,1.7rem)/1.15 var(--serif);letter-spacing:-.5px;margin:0 0 6px}
 @media (max-width:900px){.cs-grid{grid-template-columns:minmax(0,1fr)}.cs-phone{justify-self:center;max-width:270px}.cs-facts dl{grid-template-columns:repeat(2,minmax(0,1fr))}.jobs li{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:640px){.phones{margin-bottom:20px}.il-facts{grid-template-columns:minmax(0,1fr);gap:20px}.cs-list div{grid-template-columns:minmax(0,1fr)}}
+
+/* The City case study */
+.ct-hero{background:#0f0f0f;padding-bottom:clamp(56px,6vw,96px)}
+.ct-hero .crumbs{margin-bottom:clamp(36px,5vw,72px)}
+.ct-top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:32px clamp(32px,6vw,100px);align-items:end;margin-bottom:clamp(48px,6vw,88px)}
+.ct-hero h1{max-width:12ch}.ct-hero h1 span{display:block}.ct-hero .lede{margin:0;color:rgba(255,255,255,.86)}.ct-hero .btn-row{margin-top:28px}
+.ct-duo{padding:0 9% 5% 0}.ct-duo .phone{width:21%}
+.ct-hero .wt-shot,.ct-best .wt-shot{box-shadow:0 0 0 1px rgba(241,242,244,.16)}
+.ct-fig{margin:0}.ct-fig img{width:100%;height:auto;border-radius:14px;box-shadow:0 0 0 1px rgba(20,21,26,.08)}
+.ct-steps{list-style:none;margin:0 0 32px;padding:0;border-top:1px solid var(--line)}
+.ct-steps li{display:grid;grid-template-columns:minmax(0,150px) minmax(0,1fr);gap:4px 24px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line)}
+.ct-steps b{font:400 clamp(1.3rem,1.9vw,1.7rem)/1.1 var(--serif);letter-spacing:-.5px}
+.ct-steps span{color:var(--muted);font-size:1.0625rem}
+/* Editor's desk: the switches move the story with CSS alone */
+.desk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(40px,6vw,96px);align-items:start}
+.desk-form dl{margin:0 0 36px;border-top:1px solid var(--line-inv)}
+.desk-form dl div{display:grid;grid-template-columns:minmax(0,120px) minmax(0,1fr);gap:4px 24px;padding:14px 0;border-bottom:1px solid var(--line-inv)}
+.desk-form dt{color:rgba(241,242,244,.7)}.desk-form dd{margin:0}
+.desk-form fieldset{border:0;margin:0;padding:0;min-width:0}.desk-form legend{padding:0;margin-bottom:10px;font-weight:500}
+.sw{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:44px;padding:14px 0;cursor:pointer;position:relative}
+.sw input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.sw b{display:block;font:400 clamp(1.3rem,1.9vw,1.7rem)/1.15 var(--serif);letter-spacing:-.5px}.sw-t span{color:rgba(241,242,244,.7)}
+.sw i{flex:none;width:56px;height:32px;border-radius:99px;box-shadow:inset 0 0 0 1.5px rgba(241,242,244,.6);position:relative;transition:background .25s,box-shadow .25s}
+.sw i::after{content:"";position:absolute;left:6px;top:6px;width:20px;height:20px;border-radius:50%;background:var(--paper);transition:transform .3s cubic-bezier(.3,.7,.2,1)}
+.sw input:checked~i{background:var(--s5);box-shadow:inset 0 0 0 1.5px var(--s4)}.sw input:checked~i::after{transform:translateX(24px)}
+.sw input:focus-visible~i{outline:2px solid #fff;outline-offset:3px}
+.desk-map{margin:0}.desk-map figcaption{margin-top:16px;font-size:.95rem;color:rgba(241,242,244,.7);max-width:52ch}
+.map{background:var(--paper);color:var(--ink);border-radius:14px;overflow:hidden;padding:0 5% 5%;font-size:clamp(.72rem,1vw,.85rem)}
+.map-bar{margin:0 -5.6% 4%;padding:12px 0;background:#0f0f0f;color:#fff;text-align:center;font:500 1.05em/1 var(--serif);letter-spacing:.02em}
+.map p{margin:14px 0 6px;font-weight:500}
+.map-top{display:grid;grid-template-columns:2fr 1fr;gap:3%}.map-3{display:grid;grid-template-columns:repeat(3,1fr);gap:3%}.map-2{display:grid;grid-template-columns:2fr 1fr;gap:5%}
+.map-4{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.map-l{display:grid;gap:8px}
+.map-ad{margin-top:16px;padding:20px 0;background:#0f0f0f;color:#fff;text-align:center;border-radius:4px}
+.slot{position:relative;display:block;background:#d5d8e0;border-radius:4px;overflow:hidden;padding:8px;height:44px;color:#3d414c}
+.map-top .slot{height:clamp(130px,16vw,210px)}.map-3 .slot{height:clamp(54px,6vw,78px)}.map-l .slot{height:18px;padding:0}
+.map-4 .slot{height:44px}
+.slot::after{content:"";position:absolute;inset:0;border-radius:4px;background:url(/assets/img/work/the-city-door.webp) center 42%/cover;box-shadow:inset 0 0 0 3px var(--blue);opacity:0;transform:scale(.94);transition:opacity .35s,transform .5s cubic-bezier(.2,.7,.2,1)}
+.s-latest::after,.desk:has(#sw-cover:checked) .s-cover::after,.desk:has(#sw-second:checked) .s-second::after,.desk:has(#sw-picks:checked) .s-picks::after,.desk:has(#sw-trend:checked) .s-trend::after{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.slot::after,.sw i,.sw i::after{transition:none}}
+@media (max-width:860px){.ct-top{grid-template-columns:minmax(0,1fr);align-items:start}.ct-duo .phone{width:27%}.desk{grid-template-columns:minmax(0,1fr);gap:28px}.desk-map{order:-1}.desk-form{display:flex;flex-direction:column}.desk-form dl{order:2;margin:28px 0 0}.map-top .slot{height:96px}.map-3 .slot{height:44px}.map-4 .slot{height:32px}.map-l .slot{height:12px}.map-ad{padding:10px 0}.map p{margin:10px 0 5px}.sw{padding:10px 0}}
+@media (max-width:640px){.ct-steps li{grid-template-columns:minmax(0,1fr)}}

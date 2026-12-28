@@ -57,3 +57,5 @@
 
 - [Cuál Puente (English)](https://ilanolivares.com/work/cual-puente/): how public border wait times became one answer
 - [Cuál Puente (Español)](https://ilanolivares.com/es/trabajo/cual-puente/)
+- [The City Magazine (English)](https://ilanolivares.com/work/the-city/): a publishing platform a magazine team runs with no technical background
+- [The City Magazine (Español)](https://ilanolivares.com/es/trabajo/the-city/)
