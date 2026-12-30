@@ -173,3 +173,10 @@
   var io=new IntersectionObserver(function(e){if(e[e.length-1].isIntersecting){o.classList.add('on');io.disconnect();}},{threshold:.25});
   io.observe(o);
 })();
+
+/* Footer logo: brackets turn into the name, once, when it scrolls into view */
+(function(){var m=document.querySelector('.foot-mark');if(!m||!('IntersectionObserver' in window))return;
+if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+m.classList.add('pre');
+var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){m.classList.remove('pre');m.classList.add('play');io.disconnect();}},{threshold:.6});
+io.observe(m);})();
