@@ -795,3 +795,6 @@ a.sector:hover{text-decoration-thickness:2px}
 .svc-shot{margin:0}.svc-shot figcaption{margin-top:12px;font-size:.9rem;color:var(--muted)}
 .svc-hero .wt-shot img{animation:none}
 .principles a{color:var(--blue);white-space:nowrap}
+
+.hero-mail{margin-top:18px;font-size:1.0625rem;color:var(--muted)}
+.hero-mail a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
