@@ -803,3 +803,8 @@ a.sector:hover{text-decoration-thickness:2px}
 .statement{letter-spacing:-.016em;max-width:18ch;text-wrap:balance}
 @media (max-width:640px){.statement{font-weight:400;font-size:2.25rem;line-height:1.1;letter-spacing:-.01em}}
 .why-grid .lede{text-wrap:pretty}
+@media (max-width:640px){
+.display,h1,h2,.cta h2,.ab-origin h2,.ab-say li{letter-spacing:-.02em}
+.stack h3,.plan h3,.phases h3,.related b,.facts strong,.cta .mail,.contact-aside h2,.proof h3,.knot-a,.knot-b,.wt h3,.more b,.race b,.race-h span,.jobs h3,.ct-steps b,.sw b,.ab-film h3,.ab-reach b,.ab-effort b,.ab-more a,.insights-list b,.prose h2,.stage-num{letter-spacing:-.008em}
+.meter dd,.phases li::before,.ring b{letter-spacing:-.02em}
+}
