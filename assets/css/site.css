@@ -402,7 +402,7 @@ section{padding:clamp(80px,11vw,160px) 0}
 .stage-cap:hover .stage-name{text-decoration:underline;text-underline-offset:.2em}
 .stage-ctrl{display:flex;align-items:center;gap:10px;flex:none}
 .segs{display:flex;gap:4px}
-.seg{width:18px;height:28px;padding:0;border:0;background:none;color:inherit;cursor:pointer;display:grid;place-items:center}
+.seg{width:24px;height:28px;padding:0;border:0;background:none;color:inherit;cursor:pointer;display:grid;place-items:center}
 .seg i{display:block;width:100%;height:3px;border-radius:2px;background:currentColor;opacity:.25;position:relative;overflow:hidden}
 .seg.done i{opacity:.7}
 .seg.on i{opacity:.25}
