@@ -180,3 +180,13 @@ if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 m.classList.add('pre');
 var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){m.classList.remove('pre');m.classList.add('play');io.disconnect();}},{threshold:.6});
 io.observe(m);})();
+
+/* Contact form: send in place, then go to the thank-you page. Without JavaScript the form posts normally. */
+(function(){var f=document.querySelector('form.form[data-thanks]');if(!f||!window.fetch||!window.FormData)return;
+var err=f.querySelector('.form-err'),btn=f.querySelector('button[type=submit]');
+f.addEventListener('submit',function(e){e.preventDefault();if(btn.disabled)return;
+var d=new FormData(f),sv=d.getAll('services');if(sv.length>1){d.delete('services');d.append('services',sv.join(', '));}
+btn.disabled=true;f.classList.add('sending');err.hidden=true;
+fetch(f.action,{method:'POST',body:d,headers:{Accept:'application/json'}})
+.then(function(r){if(!r.ok)throw 0;location.href=f.getAttribute('data-thanks');})
+.catch(function(){btn.disabled=false;f.classList.remove('sending');err.hidden=false;});});})();

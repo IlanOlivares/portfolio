@@ -818,3 +818,6 @@ h1,h2,h3,.statement{text-wrap:balance}
 .race-h span{text-align:right;white-space:nowrap}
 .race-h span i{display:block;width:fit-content;margin:8px 0 0 auto}
 }
+.form-err{margin:0;padding:14px 18px;border-radius:14px;border:1px solid var(--ink);font-size:1rem}
+.form-err a{color:inherit}
+.form.sending .btn{opacity:.55;cursor:progress}
