@@ -798,3 +798,8 @@ a.sector:hover{text-decoration-thickness:2px}
 
 .hero-mail{margin-top:18px;font-size:1.0625rem;color:var(--muted)}
 .hero-mail a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.stage{isolation:isolate}
+.stage .det{z-index:2}
+.statement{letter-spacing:-.016em;max-width:18ch;text-wrap:balance}
+@media (max-width:640px){.statement{font-weight:400;font-size:2.25rem;line-height:1.1;letter-spacing:-.01em}}
+.why-grid .lede{text-wrap:pretty}
