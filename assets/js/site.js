@@ -190,3 +190,11 @@ btn.disabled=true;f.classList.add('sending');err.hidden=true;
 fetch(f.action,{method:'POST',body:d,headers:{Accept:'application/json'}})
 .then(function(r){if(!r.ok)throw 0;location.href=f.getAttribute('data-thanks');})
 .catch(function(){btn.disabled=false;f.classList.remove('sending');err.hidden=false;});});})();
+
+/* Header brackets: turn with the scroll, then settle upright when scrolling stops */
+(function(){var b=document.querySelector('.brand-logo .bk');if(!b||!window.requestAnimationFrame)return;
+if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var K=.3,target=0,cur=0,raf=0,t=0;
+function tick(){cur+=(target-cur)*.14;if(Math.abs(target-cur)<.08)cur=target;b.style.transform='rotate('+cur.toFixed(2)+'deg)';raf=cur===target?0:requestAnimationFrame(tick);}
+function go(){if(!raf)raf=requestAnimationFrame(tick);}
+window.addEventListener('scroll',function(){target=window.scrollY*K;go();clearTimeout(t);t=setTimeout(function(){target=Math.round(target/180)*180;go();},180);},{passive:true});})();
